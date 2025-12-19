@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">MyProfile</string>
+    <string name="name">Артём</string>
+    <string name="age_label">Возраст：</string>
+    <string name="age_value">24</string>
+    <string name="specialization_label">Специализация：</string>
+    <string name="specialization_value">Android-разработчик</string>
+    <string name="tab_photos">Фото</string>
+    <string name="tab_projects">Проекты</string>
+    <string name="tab_posts">Посты</string>
+</resources>
